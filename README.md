@@ -1,9 +1,8 @@
 ## educate.io
-
 The best education mastered with AI , a remarkable movement on the new ecosystem.
 hosted by vortex, wolfist and aalex
 
-wolfist academy is currently hosting this app
+hosted by wolfist academy
 
 https://github.com/ocryptocode/aalex
 
