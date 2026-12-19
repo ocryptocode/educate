@@ -1,8 +1,6 @@
-## educate
+## educate 
 
-
-
-The best education mastered with AI , a remarkable movement on the new ecosystem.
+ , a remarkable movement on the new ecosystem.
 hosted by vortex, wolfist and aalex.
 hosted by wolfist academy
 
