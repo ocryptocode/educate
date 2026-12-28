@@ -1,14 +1,11 @@
 ## educate 
-
-
 hosted by vortex, wolfist and aalex.
 hosted by wolfist academy
 
 https://github.com/ocryptocode/aalex
 
 ## benefits
-
-Universities charge thousands of dollars , when you can learn everything with educate.
+Universities charge thousands of dollars, when you can learn everything with educate.
 
 A revolutionary AI education system
 
