@@ -1,7 +1,5 @@
 ## educate 
 hosted by vortex, wolfist and aalex.
-hosted by wolfist academy
-
 https://github.com/ocryptocode/aalex
 
 ## benefits
